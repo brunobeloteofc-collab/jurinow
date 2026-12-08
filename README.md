@@ -1,6 +1,6 @@
 # JURINOW
 
-Protótipo visual da plataforma de estudos para concursos jurídicos. A página foi construída em HTML, CSS e JavaScript e pode ser publicada como site estático no GitHub Pages.
+Protótipo visual da plataforma de estudos para concursos jurídicos. A página foi construída em HTML, CSS e JavaScript e é publicada como site estático no Render, com o código versionado no GitHub.
 
 ## O que está no protótipo
 
@@ -18,7 +18,7 @@ As ilustrações atuais são vetoriais de demonstração. As imagens finais gera
 
 Não inclua credenciais, dados de clientes, chaves de API ou arquivos `.env` no repositório.
 
-## GitHub Pages
+## Publicação
 
-O workflow em `.github/workflows/pages.yml` publica o conteúdo da raiz quando houver push para `main`. No repositório, habilite **Settings → Pages → Build and deployment → GitHub Actions**. O arquivo publicado é `index.html`.
+O Render acompanha a branch `main` e publica o conteúdo da raiz (`.`). Como é um site estático sem etapa de build, o comando de build fica vazio e `index.html` é servido diretamente. Novos commits no GitHub disparam novas publicações.
 
